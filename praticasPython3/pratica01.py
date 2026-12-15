@@ -7,3 +7,11 @@ userNome = input("Digite seu nome: ")
 userIdade = input("Digite sua idade: ")
 userPeso = input("Digite seu peso: ")
 userAltura = input("Digite sua altura: ")
+
+#Exibindo saída, conforme dados de entrada:
+print("\nFICHA DE USUÁRIO")
+print(f"NOME: {userNome}")
+print(f"IDADE: {userIdade}")
+print(f"PESO: {userPeso}")
+print(f"ALTURA: {userAltura}")
+

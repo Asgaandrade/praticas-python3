@@ -1,6 +1,4 @@
-#Relembrando um pouco de Python3
-#Nesse arquivo vou trabalhar com a base, entras e saídas (input and print) e variáveis.
-#Além de ir trabalhando com o Git e GitHub para controle de versões.
+#Criando um projeto de sistema helpdesk para praticar a linguagem Python.
 
 #Recebendo entradas do usuário via terminal:
 userNome = input("Nome: ")
@@ -17,5 +15,6 @@ print(f"SETOR: {userSetor}")
 print(f"T/CHAMADO: {tipoChamado}")
 print(f"N/PRIORIDADE: {nivelPrioridade}")
 
+#Mensagem informativa para o usuário:
 print(f"\nINFO: {userNome}, seu chamado está sendo processado. O técnico responsável entrara em contato em até 24 horas.")
 
